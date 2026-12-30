@@ -1,0 +1,15 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+c488edf9e0906cb87b3abca5dcf3098e52f18ac5d3e17b96e32b48ffd56faff4  Faces.lean
+'CubeRigidity.Faces.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Faces.parallelCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Faces.minority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Faces.sameSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Faces.balanceStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Faces.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+efc886703309e432a99b4221aaa33c4758d5ce480050ede6ad26bfd100855a76  Motion.lean
+'CubeRigidity.Motion.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Motion.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Motion.marginalChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Motion.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeRigidity.Motion.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
